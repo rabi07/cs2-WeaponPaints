@@ -2,13 +2,13 @@ name: Build
 
 on:
   push:
-    branches: [ "main" ]
+    branches: [ "test-pr-440" ]
     paths-ignore:
       - '**/README.md'
       - '**/.gitignore'
       - '**/LICENSE'
   pull_request:
-    branches: [ "main" ]
+    branches: [ "test-pr-440" ]
     paths-ignore:
       - '**/README.md'
       - '**/.gitignore'
